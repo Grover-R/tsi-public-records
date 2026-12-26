@@ -13,4 +13,16 @@ Records are grouped by agency or department and year or fiscal year. The file de
 | [HS-27-0198 — FY2027 STEP award details (PDF)](sangamon-county/sheriffs-office/fy2027/HS-27-0198-STEP-award-details-agency-redacted.pdf) | Snapshot Dec. 19, 2026 | IDOT Euna Grants award details | Five-page award details and two-page agency redaction log; two agency redactions dated Dec. 24, 2026. Released Dec. 26, 2026. |
 
 
+### Thanksgiving traffic safety enforcement — FOIA R008388-121426
+
+Request dated Dec. 14, 2026, to the Sangamon County Sheriff's Office concerning the November 20–30, 2026 campaign. Related grant agreement, budget and award records appear above. The following copies were released by TSI Dec. 26, 2026; TSI's additional privacy redactions and the static transcription are identified below.
+
+| Record | Date or period | Notes |
+| --- | --- | --- |
+| [FOIA extension letter (PDF)](sangamon-county/sheriffs-office/2026/thanksgiving-traffic-enforcement/R008388-121426/2026-12-21-FOIA-extension-letter-TSI-redacted.pdf) | Dec. 21, 2026 | Response deadline extended; TSI redacted requester home address and personal email. |
+| [FOIA full-release letter (PDF)](sangamon-county/sheriffs-office/2026/thanksgiving-traffic-enforcement/R008388-121426/2026-12-24-FOIA-full-release-letter-TSI-redacted.pdf) | Dec. 24, 2026 | Response letter includes traffic-safety counts; TSI redacted requester home address and personal email. |
+| [FOIA partial-release letter (PDF)](sangamon-county/sheriffs-office/2026/thanksgiving-traffic-enforcement/R008388-121426/2026-12-24-FOIA-partial-release-letter-TSI-redacted.pdf) | Dec. 24, 2026 | Explains release with redactions; TSI redacted requester home address and personal email. |
+| [Thanksgiving STEP activity sheets (PDF)](sangamon-county/sheriffs-office/2026/thanksgiving-traffic-enforcement/R008388-121426/2026-thanksgiving-STEP-activity-sheets-TSI-redacted.pdf) | Thanksgiving 2026 campaign | Six scanned sheets supplied by Sheriff's Office. TSI redacted citation identifiers, badge numbers and handwritten signatures; officer names, reported hours and activity counts retained. Original date and fiscal-year markings retained as supplied. |
+| [BSPE 205 Thanksgiving report — TSI data transcription (PDF)](sangamon-county/sheriffs-office/2026/thanksgiving-traffic-enforcement/R008388-121426/2026-thanksgiving-BSPE-205-TSI-data-transcription.pdf) | FFY 2027, Thanksgiving campaign | Static transcription of completed data fields in the supplied interactive XFA document, not the original form or a facsimile; original kept private. |
+
 [The Springfield Informant](https://thespringfieldinformant.blogspot.com/)
